@@ -29,7 +29,7 @@ export default function Products() {
                 Products
             </h1>
 
-            <div className="max-w-[1320px] m-10">
+            <div className="max-w-[1320px] mx-auto m-10">
                 <div className="grid grid-cols-4 gap-4">
                     {products.map((obj) => (
                         <ProductCard
