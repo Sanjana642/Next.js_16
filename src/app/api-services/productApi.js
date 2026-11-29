@@ -13,7 +13,7 @@ let getProducts = async () => {
 
 export { getProducts };
 
-const getProduct = async (id) => {
+let getProductDetails = async (id) => {
     try {
         const response = await axios.get(`https://dummyjson.com/products/${id}`);
         return response.data;
@@ -26,7 +26,7 @@ const getProduct = async (id) => {
     }
 };
 
-export { getProduct };
+export { getProductDetails };
 
 // another way to write the above code is as follows:
 // let getProducts = () => {
@@ -35,4 +35,3 @@ export { getProduct };
 // }
 
 // export = { getProducts};
-// time - 1.52
