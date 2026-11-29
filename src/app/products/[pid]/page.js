@@ -1,6 +1,7 @@
 
 "use client";
 
+import React from "react";
 import { useState } from "react";
 import { useParams } from "next/navigation";
 
@@ -81,7 +82,7 @@ const products = [
 ];
 
 export default function ProductDetails() {
-  const params = useParams();
+  const params = useParams(); 
   const product = products.find((p) => p.id === params.pid);
 
   const [selectedImage, setSelectedImage] = useState(0);
