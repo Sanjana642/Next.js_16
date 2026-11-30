@@ -1,7 +1,7 @@
 
 import axios from "axios";
 
-let getProducts = async () => {
+const getProducts = async () => {
     try {
         const response = await axios.get("https://dummyjson.com/products");
         return response.data.products;
@@ -26,7 +26,6 @@ const getProductDetails = async (id) => {
     }
 };
 
-// Keep both names available for existing imports.
 const getProduct = getProductDetails;
 
 export { getProducts, getProductDetails, getProduct };
